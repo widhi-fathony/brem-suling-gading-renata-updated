@@ -1,0 +1,1 @@
+export default function StatusBadge({status}) { const map={'Selesai':'success','Dibatalkan':'danger','Dikirim':'warning','Dikemas':'info','Diproses':'info','Menunggu Konfirmasi':'pending'}; return <span className={`status-badge ${map[status]||'neutral'}`}>{status}</span>; }

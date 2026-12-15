@@ -1,0 +1,1 @@
+Salin empat file gambar dari folder img milik tim ke folder ini. Pertahankan nama file persis seperti di README.md.

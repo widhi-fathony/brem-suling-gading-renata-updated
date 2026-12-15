@@ -1,0 +1,6 @@
+import { Link } from 'react-router-dom';
+import { Instagram, MessageCircle, MapPin } from 'lucide-react';
+export default function Footer({profile}) {
+  const phone=profile?.contact_phone||'6281234567890';
+  return <footer className="footer"><div className="container footer-grid"><div><div className="brand footer-brand"><img className="brand-logo" src="/img/logo%20brem.png" alt="Logo Brem Suling Gading Renata"/><span>Brem Suling<small>Gading Renata · Madiun</small></span></div><p>Brem padat khas Madiun dengan cita rasa original sejak 2006.</p></div><div><h4>Jelajahi</h4><Link to="/katalog">Katalog Produk</Link><Link to="/tentang">Tentang Kami</Link><Link to="/lacak">Lacak Pesanan</Link></div><div><h4>Hubungi Kami</h4><span><MapPin size={15}/> Mejayan, Kabupaten Madiun</span><a href={`https://wa.me/${phone}`} target="_blank" rel="noreferrer"><MessageCircle size={15}/> WhatsApp</a><a href={(profile?.shopee_url && profile.shopee_url !== 'https://shopee.co.id/' ? profile.shopee_url : 'https://shopee.co.id/bremsulinggading_renata#product_list')} target="_blank" rel="noreferrer"><Instagram size={15}/> Shopee</a></div></div><div className="container footer-bottom">© {new Date().getFullYear()} Brem Suling Gading Renata. Dibuat dengan sepenuh hati.</div></footer>;
+}
